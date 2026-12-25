@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add Halfdesk MCP Server] - {PR_MERGE_DATE}
+
+- Add Halfdesk to the official registry: run your Halfdesk AI Suites from your assistant (read and write records, start and undo runs, run actions, change suites), with spending, deletes and safety changes waiting for a click in the Halfdesk app. Local stdio server from npm, `npx -y halfdesk-mcp@0.1.0`, that talks to the Halfdesk desktop app on your own machine.
+
 ## [Add Pochi MCP Server] - 2026-12-24
 
 - Add Pochi to the official registry: schedule and publish social posts to Instagram, Threads, Facebook, YouTube and TikTok (TikTok as drafts), write captions and read post insights. Hosted Streamable HTTP server at https://pochi.icery.tw/mcp with OAuth 2.1 sign-in (PKCE and dynamic client registration), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.

@@ -6794,6 +6794,18 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
     remoteUrl: "https://mcp.justpublish.ai/",
   },
   {
+    name: "halfdesk",
+    title: "Halfdesk",
+    description:
+      "Run your Halfdesk AI Suites from your assistant. Halfdesk is a free, open-source desktop app that turns AI workflows into apps with their own pages, records and buttons, run by your own AI on your computer. Read and write a suite's records, start, stop and undo runs, run its actions, and change suites and their dashboards. Spending money, deleting, and changes to a suite's gates, keys, domains or MCP servers wait for a click in the Halfdesk app, and the tool says so. 31 tools in Halfdesk 0.1.6, with read-only and destructive hints. Official server run by ArtKey AI. Local stdio server `halfdesk-mcp` (Apache-2.0) from npm through `npx`; needs Node.js 18 or newer and the Halfdesk app with Settings → Other agents → Let other agents control Halfdesk turned on. It talks to the app over a local pipe or socket, never a network port, and opens Halfdesk in the tray when it's closed.",
+    icon: "https://halfdesk.io/apple-icon",
+    homepage: "https://halfdesk.io/docs/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "halfdesk-mcp@0.1.0"],
+    },
+  },
+  {
     name: "handlepilot",
     title: "HandlePilot",
     description:
